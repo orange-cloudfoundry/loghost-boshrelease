@@ -12,6 +12,8 @@ chmod 0755 ${logRoot}
 cp ${jobRoot}/config/apparmor-loghost.conf /etc/apparmor.d/local/usr.sbin.rsyslogd
 chmod 0644 /etc/apparmor.d/local/usr.sbin.rsyslogd
 
+apparmor_parser -r /etc/apparmor.d/usr.sbin.rsyslogd
+ 
 cp ${jobRoot}/config/rsyslog-loghost.conf /etc/rsyslog.d/100-rsyslog-loghost.conf
 chmod 0644 /etc/rsyslog.d/100-rsyslog-loghost.conf
 
